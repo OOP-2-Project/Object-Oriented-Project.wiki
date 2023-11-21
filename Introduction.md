@@ -2,10 +2,7 @@
 ### **Scope**
 ### **Purpose**
 ### **Scope**
-### **Deliverables**
-### **Exclusions:**
-### **Assumptions:**
-### **Design Patterns Used**:
+### **Purpose**
 
 
 
