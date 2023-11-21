@@ -1,3 +1,16 @@
+### **Members**
+### **Scope**
+### **Need**
+### **Scope**
+### **Deliverables**
+### **Exclusions:**
+### **Assumptions:**
+### **Design Patterns Used**:
+
+
+
+***
+
 #  **Members**
 
 Ethan Lee Chong - 81603273
