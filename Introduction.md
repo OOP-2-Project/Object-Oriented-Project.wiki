@@ -22,19 +22,23 @@ _**Scope**_: Our team will develop a system that will accept Object Oriented Pro
 * GitHub Repository.
 * Code Documentation.
 * Demo Video.
-* Presentation Video. Exclusions:
+* Presentation Video. 
+### _**Exclusions:**_
 * Plagiarism Detection - system will not detect plagiarism.
 * System will not support other programming languages.
 * System does not consider submission deadlines and late submission penalties.
-* System will not check if students have more than one submission Constraints:
+* System will not check if students have more than one submission Constraints.
 * System will be designed to run on Java compatible platforms.
 * System will be designed to handle a certain number of submissions.
 * System must follow SOLID design principles.
-* System must be implemented in Java. Assumptions:
+* System must be implemented in Java. 
+* System will grade projects that cannot compile with a grade of 0.
+### _**Assumptions:**_
 * System will assume submissions are formatted to the requirements of the system.
 * System will assume test cases will be provided by the assignment giver.
 * System will assume test case weighting will be provided by the assignment giver.
-* System will take submissions from myElearning.
+* System will assume every student file has test cases for each class
+* System will assume students followed a template
 
 ### **Design Patterns Used**:
 * Strategy
