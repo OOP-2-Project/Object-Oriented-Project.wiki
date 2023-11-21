@@ -6,7 +6,6 @@
 
 ***
 
-***
 
 ### **Deliverables**
 * GitHub Repository.
