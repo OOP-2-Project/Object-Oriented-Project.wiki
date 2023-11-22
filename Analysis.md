@@ -1,3 +1,4 @@
+### **Use Case**
 ### **Deliverables**
 ### **Exclusions**
 ### **Assumptions**
@@ -5,6 +6,11 @@
 
 
 ***
+
+# **Use Case**
+* **Grade projects**
+_Actor(s):_ Teacher
+Description:
 
 
 ### **Deliverables**
