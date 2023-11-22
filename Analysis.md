@@ -10,9 +10,9 @@
 # **Use Case**
 * **Grade projects**
 
-_Actor(s):_ Teacher
+### _Actor(s):_ Teacher
 
-Description: The teacher will submit the packages of their students into the designated file. The teacher will place the needed file paths into the designated locations. The teacher will be presented with a breakdown of the student's results.
+### Description: The teacher will submit the packages of their students into the designated file. The teacher will place the needed file paths into the designated locations. The teacher will be presented with a breakdown of the student's results.
 
 ## **Target**
 Teachers who seek to grade java code assignments using test cases.
