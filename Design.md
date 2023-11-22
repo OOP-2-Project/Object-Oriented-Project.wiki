@@ -12,7 +12,11 @@
 * Iterators
 
 # **Conformance to SOLID Design Principles**
-
+**S**-Single Responsibility: Our classes maintained a single function and purpose
+**O**-Open-Closed: With the use of iterators we created an environment where other developers can make additions to our code yet not chance the fundamental initial code
+**L**-Liskov Substitution: Our subtypes do not alter the methods of their parents and maintain functionality
+**I**-Interface Segregation: Our classes use only the interfaces they need with only the methods they need
+**D**-Dependency Inversion: Our classes maintain the rule 'High-level modules should not depend on low-level modules. Both should depend on abstractions'
 
 
 # **Class Diagrams**
