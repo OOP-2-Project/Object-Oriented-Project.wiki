@@ -14,7 +14,7 @@
  _Actor(s):_ Teacher
 
 
- Description: The teacher will submit the packages of their students into the designated file. The teacher will place the needed file paths into the designated locations. The teacher will be presented with a breakdown of the student's results.
+ Description: The teacher will submit the packages of their students into the designated file. The teacher will place the needed file paths into the designated locations. After some time the teacher will be presented with a breakdown of the student's marks along with a break down that does not contain much information in the form of a PDF.
 
 
 * **Grade projects(failed test case)**
@@ -23,7 +23,7 @@
  _Actor(s):_ Teacher
 
 
- Description: The teacher will submit the packages of their students into the designated file. The teacher will place the needed file paths into the designated locations. The teacher will be presented with a breakdown of the student's results.
+ Description: The teacher will submit the packages of their students into the designated file. The teacher will place the needed file paths into the designated locations. After some time the teacher will be presented with a breakdown of the student's marks along with a break down that states the errors in the students work and which test cases failed and why.
 
 
 * **Grade projects(Does not compile)**
@@ -32,7 +32,7 @@
  _Actor(s):_ Teacher
 
 
- Description: The teacher will submit the packages of their students into the designated file. The teacher will place the needed file paths into the designated locations. The teacher will be presented with a breakdown of the student's results.
+ Description: The teacher will submit the packages of their students into the designated file. The teacher will place the needed file paths into the designated locations. After some time the teacher will be notified that the packages does not compile and will be given an empty breakdown.
 
 ## **Target**
 Teachers who seek to grade java code assignments using test cases.
